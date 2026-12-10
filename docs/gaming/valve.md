@@ -24,7 +24,7 @@ A CLI/GUI tool to create, read, and write several pack file formats.
 [Source 2 Viewer](https://s2v.app)<br>
 View, export, and decompile Source 2 assets.
 
-[Steam Achievement Manager](https://github.com/gibbed/SteamAchievementManager)
+[Steam Achievement Manager](https://github.com/gibbed/SteamAchievementManager)<br>
 A lightweight, portable application used to manage achievements and statistics in the popular PC gaming platform Steam.
 
 [Decky Loader](https://decky.xyz)<br>
@@ -70,3 +70,5 @@ A SourceMod plugin which allows CSGO servers to be joinable again.
 WIP Intelligent Game Coordinator for CS:GO
 
 ## Deadlock
+[Deadlock Mod Manager](https://deadlockmods.app)<br>
+A mod manager for the Valve game Deadlock, with built in GameBanana catalog, mod profiles, and server browser and stats.

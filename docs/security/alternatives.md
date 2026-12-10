@@ -32,6 +32,9 @@ Professional, real-time animation software.
 [Kopuz](https://kopuz.temidara.rocks)<br>
 Lightweight music player, play from local folders, stream from Jellyfin or Navidrome, connect YouTube Music and SoundCloud.
 
+[Sonora](https://sonorahq.org)<br>
+A music player for Spotify, Apple Music, YouTube Music, Tidal, Deezer, Jellyfin, Plex, Subsonic and your own files.
+
 [foobar2000](https://foobar2000.org)<br>
 Play all mainstream audio formats, many built-in DSP effects, support for ripping Audio CDs as well as transcoding.
 

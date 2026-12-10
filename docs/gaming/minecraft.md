@@ -50,6 +50,9 @@ A Minecraft image to mapart schematic and map.dat generator.
 [Modrinth](https://modrinth.com)<br>
 The place for Minecraft mods, resource packs, data packs, shaders, modpacks, plugins, and servers!
 
+[mcsrc.dev](https://mcsrc.dev)<br>
+A browser-based tool for viewing decompiled Minecraft Java Edition source code. (1.14.4 - LATEST)
+
 ## Launcher(s)
 
 [Prism Launcher](https://prismlauncher.org)<br>
