@@ -125,6 +125,9 @@ Icons by Google.
 [FilterLists](https://filterlists.com)<br>
 Directory of filter and host lists for advertisements, trackers, malware, and annoyances.
 
+[waifu2x](https://www.waifu2x.net)<br>
+Upscale Anime-Style Art using Deep Convolutional Neural Networks.
+
 ## File Storage(s)
 :star: [CatBox](https://catbox.moe)<br>
 [LitterBox](https://litterbox.catbox.moe) (Temporary)<br>
@@ -171,6 +174,10 @@ Extensive knowledge on video production.
 
 [buyfags.moe](https://buyfags.moe)<br>
 A wiki to give information on purchasing, storing, displaying and looking after Japanese merchandise. 
+
+## Reverse Image Search
+[SauceNAO](https://saucenao.com)<br>
+Reverse image search engine.
 
 ## Image Board(s)
 !!! warning
