@@ -28,14 +28,6 @@ Selling games, ebooks, software, and other digital content at a great price, whi
 :star: [IsThereAnyDeal](https://isthereanydeal.com)<br>
 Search for any current or past deals on video games, with price tracking & history.
 
-:star: [Anna's Archive](https://annas-archive.gl) (1)<br>
-The world’s largest open-source open-data library.
-{ .annotate }
-
-1.  Mirrors:<br>
-    [annas-archive.pk](https://annas-archive.pk)<br>
-    [annas-archive.gd](https://annas-archive.gd)
-
 :star: [Z-Library](https://z-lib.sk)<br>
 The world’s largest e-book library.
 
@@ -179,6 +171,12 @@ A wiki to give information on purchasing, storing, displaying and looking after 
 [SauceNAO](https://saucenao.com)<br>
 Reverse image search engine.
 
+[trace.moe](https://trace.moe)<br>
+A search engine that allows you to find the source of a screenshot from an anime.
+
+[Multi-service image search](https://iqdb.org)<br>
+Search among multiple anime related imageboards.
+
 ## Image Board(s)
 !!! warning
 
@@ -194,4 +192,7 @@ Anonymous image-based board where anyone can post comments and images.
 If it exists, there is porn of it.
 
 [konachan](https://konachan.com)<br>
-Wallpaper-based imageboard.
+Wallpaper-based anime imageboard.
+
+[yande.re](https://yande.re)<br>
+Hi-res anime images.

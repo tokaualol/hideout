@@ -1,7 +1,7 @@
 ## Roblox
 <hr>
 
-[Corestrap (Formerly known as Bloxstrap.)](https://github.com/selvoxel/corestrap)<br>
+[Corestrap (Formerly known as Bloxstrap)](https://github.com/selvoxel/corestrap)<br>
 A third-party replacement for the standard Roblox bootstrapper, providing additional useful features and improvements. 
 
 [Sober](https://sober.vinegarhq.org/)<br>
